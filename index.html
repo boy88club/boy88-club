@@ -1,0 +1,2723 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>BOY88.CLUB - Tài Xỉu TX</title>
+  <style>
+    :root {
+      --bg-outer: #050a08;
+      --bg-felt-edge: #082419;
+      --bg-felt-center: #0f3d2b;
+      --gold-light: #fef08a;
+      --gold-main: #d4af37;
+      --gold-dark: #8a6d1c;
+      --blue-light: #93c5fd;
+      --blue-main: #2563eb;
+      --blue-dark: #1e3a8a;
+      --text-light: #f8fafc;
+      --glass: rgba(6, 16, 12, 0.82);
+    }
+
+    * {
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-user-select: none;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: radial-gradient(circle at top center, #0d2e21 0%, #050a08 70%, #020403 100%);
+      color: var(--text-light);
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-bottom: 24px;
+    }
+
+    /* ================= HEADER ================= */
+    .top-bar {
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      gap: 10px;
+      z-index: 50;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Logo TX trong ô vuông vàng kim sang trọng */
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #fef08a 0%, #d4af37 50%, #8a6d1c 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #071911;
+      font-weight: 900;
+      font-size: 17px;
+      letter-spacing: 1px;
+      border: 1.5px solid #fef9c3;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.45), inset 0 1px 2px rgba(255, 255, 255, 0.7);
+    }
+
+    .brand h1 {
+      font-size: 1.2rem;
+      letter-spacing: 1.2px;
+      background: linear-gradient(to right, #fef08a, #d4af37, #fef08a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 900;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      color: #cbd5e1;
+      margin-top: 2px;
+      letter-spacing: 0.2px;
+    }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .session-pill {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(5, 14, 10, 0.92));
+      border: 1px solid var(--gold-main);
+      color: var(--gold-light);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.74rem;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+
+    .balance-box {
+      background: var(--glass);
+      border: 1.5px solid var(--gold-main);
+      border-radius: 999px;
+      padding: 4px 6px 4px 12px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+    }
+
+    .balance-val {
+      color: var(--gold-light);
+      font-weight: 800;
+      font-size: 0.92rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .btn-mini {
+      background: linear-gradient(135deg, #facc15, #b4861e);
+      color: #06150f;
+      border: none;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-weight: 800;
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.15s, filter 0.15s, box-shadow 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+    }
+
+    .btn-mini:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-mini:active { transform: scale(0.95); }
+
+    .btn-mini.dark {
+      background: rgba(10, 26, 19, 0.92);
+      color: var(--gold-light);
+      border: 1px solid rgba(212, 175, 55, 0.55);
+    }
+
+    /* Nút bàn tay bật/tắt Tự nặn / Tự mở */
+    .hand-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold-main);
+      background: rgba(10, 26, 19, 0.92);
+      color: var(--gold-light);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .hand-toggle-btn:hover { transform: translateY(-1px); filter: brightness(1.1); }
+    .hand-toggle-btn:active { transform: scale(0.95); }
+
+    .hand-toggle-btn.squeeze-on {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.35), rgba(138, 109, 28, 0.6));
+      border-color: #fef08a;
+      box-shadow: 0 0 14px rgba(250, 204, 21, 0.45), 0 3px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .hand-icon { font-size: 0.98rem; line-height: 1; }
+    .hand-label { font-size: 0.74rem; font-weight: 800; }
+
+    /* ================= BÀN CHƠI CHÍNH (MÀN HÌNH DỌC) ================= */
+    .game-table-wrap {
+      width: 100%;
+      max-width: 960px;
+      padding: 4px 12px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .game-table {
+      width: 100%;
+      background: radial-gradient(ellipse at 50% 25%, var(--bg-felt-center) 0%, var(--bg-felt-edge) 68%, #04120c 100%);
+      border: 3px solid var(--gold-main);
+      border-radius: 30px;
+      box-shadow:
+        0 0 0 5px #040d09,
+        0 0 0 7px var(--gold-dark),
+        0 24px 60px rgba(0, 0, 0, 0.85),
+        inset 0 0 55px rgba(0, 0, 0, 0.65);
+      padding: 20px 14px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+    }
+
+    /* Khu vực giữa phía trên: Đồng hồ + Đĩa + Bát */
+    .center-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .timer-pill {
+      background: rgba(3, 10, 7, 0.88);
+      border: 1.5px solid var(--gold-main);
+      color: var(--gold-light);
+      padding: 5px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.6);
+    }
+
+    .timer-num {
+      color: #fef08a;
+      font-size: 1.05rem;
+      min-width: 24px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timer-num.urgent {
+      color: #fb7185;
+      animation: blink 0.5s infinite;
+    }
+
+    @keyframes blink { 50% { opacity: 0.35; } }
+
+
+    .win-float-layer { position:absolute; inset:0; z-index:30; pointer-events:none; display:flex; align-items:center; justify-content:center; overflow:visible; }
+    .win-float { position:absolute; color:#fef08a; font-size:1.35rem; font-weight:1000; text-shadow:0 2px 5px #000, 0 0 18px #facc15; white-space:nowrap; animation: winMoneyRise 1.8s ease-out forwards; }
+    @keyframes winMoneyRise { 0% { opacity:0; transform:translateY(18px) scale(.65); } 15% {opacity:1; transform:translateY(0) scale(1.12);} 100% {opacity:0; transform:translateY(-95px) scale(1);} }
+    .deposit-help { margin-top:10px; padding:10px 12px; border-radius:10px; background:rgba(15,23,42,.08); color:#334155; font-size:.78rem; line-height:1.5; }
+
+    .plate-arena {
+      width: 224px;
+      height: 224px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Đĩa sứ trắng/đỏ nhạt sang trọng */
+    .plate {
+      width: 218px;
+      height: 218px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #fff1f2 0%, #ffe4e6 38%, #e2e8f0 74%, #94a3b8 100%);
+      border: 6px solid var(--gold-main);
+      box-shadow:
+        0 16px 36px rgba(0, 0, 0, 0.85),
+        inset 0 8px 20px rgba(15, 23, 42, 0.22),
+        inset 0 -4px 12px rgba(255, 255, 255, 0.75);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 700px;
+    }
+
+    .plate-inner-ring {
+      width: 162px;
+      height: 162px;
+      border-radius: 50%;
+      background: radial-gradient(circle at center, #3b1219 0%, #170609 100%);
+      border: 2.5px solid rgba(212, 175, 55, 0.75);
+      box-shadow: inset 0 6px 18px rgba(0, 0, 0, 0.85);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 3D Dice */
+    .dice-scene {
+      width: 136px;
+      height: 136px;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    .die-wrapper {
+      position: absolute;
+      width: 46px;
+      height: 46px;
+      perspective: 420px;
+    }
+
+    .die-wrapper.pos-0 { top: 14px; left: 45px; }
+    .die-wrapper.pos-1 { bottom: 16px; left: 14px; }
+    .die-wrapper.pos-2 { bottom: 16px; right: 14px; }
+
+    .die-cube {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.2, 0.85, 0.32, 1.15);
+    }
+
+    .die-cube.shaking {
+      animation: diceSpin 0.24s linear infinite;
+    }
+
+    @keyframes diceSpin {
+      0% { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+      100% { transform: rotateX(360deg) rotateY(360deg) rotateZ(180deg); }
+    }
+
+    .die-face {
+      position: absolute;
+      width: 46px;
+      height: 46px;
+      background: linear-gradient(145deg, #ffffff 0%, #e7e5e4 100%);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 9px;
+      box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.14);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      padding: 5px;
+      gap: 2px;
+      backface-visibility: hidden;
+    }
+
+    .pip {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #18181b;
+      align-self: center;
+      justify-self: center;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+    }
+
+    .pip.red { background: #dc2626; }
+
+    .face-1 { transform: rotateY(0deg) translateZ(23px); }
+    .face-6 { transform: rotateY(180deg) translateZ(23px); }
+    .face-2 { transform: rotateY(90deg) translateZ(23px); }
+    .face-5 { transform: rotateY(-90deg) translateZ(23px); }
+    .face-3 { transform: rotateX(90deg) translateZ(23px); }
+    .face-4 { transform: rotateX(-90deg) translateZ(23px); }
+
+    /* Bát sứ đen đục tối giản có thể kéo nặn */
+    .bowl {
+      width: 188px;
+      height: 188px;
+      border-radius: 50%;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle at 32% 28%, #3f3f46 0%, #18181b 42%, #09090b 80%, #000000 100%);
+      border: 4px solid var(--gold-main);
+      box-shadow:
+        0 18px 38px rgba(0, 0, 0, 0.92),
+        inset 0 10px 24px rgba(255, 255, 255, 0.14),
+        inset 0 -14px 28px rgba(0, 0, 0, 0.85);
+      cursor: grab;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+      transition: opacity 0.35s ease;
+    }
+
+    .bowl.dragging { cursor: grabbing; }
+
+    .bowl.smooth-move {
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+    }
+
+    .bowl.shaking-bowl {
+      animation: shakeBowl 0.14s ease-in-out infinite;
+    }
+
+    @keyframes shakeBowl {
+      0% { transform: translate(-50%, -50%) translate(-7px, -4px) rotate(-4deg); }
+      25% { transform: translate(-50%, -50%) translate(7px, 5px) rotate(4deg); }
+      50% { transform: translate(-50%, -50%) translate(-6px, 6px) rotate(-3deg); }
+      75% { transform: translate(-50%, -50%) translate(6px, -5px) rotate(3deg); }
+      100% { transform: translate(-50%, -50%) translate(-7px, -4px) rotate(-4deg); }
+    }
+
+    .bowl-ring {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(212, 175, 55, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bowl-crest {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.2), transparent);
+      color: var(--gold-light);
+      font-weight: 900;
+      font-size: 0.78rem;
+      letter-spacing: 0.8px;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .bowl-hint {
+      position: absolute;
+      bottom: 18px;
+      font-size: 0.65rem;
+      color: var(--gold-light);
+      background: rgba(0, 0, 0, 0.7);
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      pointer-events: none;
+    }
+
+    .result-banner {
+      min-height: 24px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      letter-spacing: 0.4px;
+      color: var(--gold-light);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+      text-align: center;
+    }
+
+    /* ================= 2 CỬA CƯỢC TÀI & XỈU SONG SONG ================= */
+    .bet-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .bet-zone {
+      border-radius: 22px;
+      padding: 16px 10px;
+      text-align: center;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 162px;
+      box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.5), 0 8px 18px rgba(0, 0, 0, 0.4);
+    }
+
+    .bet-zone.tai {
+      background: linear-gradient(180deg, rgba(120, 83, 12, 0.38) 0%, rgba(16, 12, 4, 0.78) 100%);
+      border: 2px solid rgba(250, 204, 21, 0.55);
+    }
+
+    .bet-zone.xiu {
+      background: linear-gradient(180deg, rgba(29, 78, 216, 0.35) 0%, rgba(6, 14, 34, 0.78) 100%);
+      border: 2px solid rgba(96, 165, 250, 0.55);
+    }
+
+    .bet-zone:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .bet-zone:active { transform: scale(0.98); }
+
+    .bet-zone.tai.active-win {
+      border-color: #fef08a;
+      background: radial-gradient(circle, rgba(250, 204, 21, 0.42), rgba(24, 18, 5, 0.85));
+      box-shadow: 0 0 28px rgba(250, 204, 21, 0.75), inset 0 0 20px rgba(250, 204, 21, 0.35);
+      animation: pulseWin 0.85s infinite alternate;
+    }
+
+    .bet-zone.xiu.active-win {
+      border-color: #93c5fd;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.45), rgba(7, 16, 38, 0.85));
+      box-shadow: 0 0 28px rgba(59, 130, 246, 0.8), inset 0 0 20px rgba(96, 165, 250, 0.35);
+      animation: pulseWin 0.85s infinite alternate;
+    }
+
+    @keyframes pulseWin {
+      from { transform: scale(1); }
+      to { transform: scale(1.03); }
+    }
+
+    .zone-title {
+      font-size: 2.15rem;
+      font-weight: 900;
+      letter-spacing: 3px;
+      line-height: 1.05;
+      margin-bottom: 4px;
+    }
+
+    .bet-zone.tai .zone-title { color: #fde047; text-shadow: 0 2px 10px rgba(250, 204, 21, 0.4); }
+    .bet-zone.xiu .zone-title { color: #60a5fa; text-shadow: 0 2px 10px rgba(59, 130, 246, 0.45); }
+
+    .zone-range {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 6px;
+    }
+
+    .zone-odds {
+      font-size: 0.7rem;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fef08a;
+      margin-bottom: 10px;
+    }
+
+    .my-bet-badge {
+      background: linear-gradient(135deg, #16a34a, #15803d);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 5px 16px;
+      border-radius: 999px;
+      border: 1.5px solid #86efac;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+      min-width: 112px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .my-bet-badge.empty {
+      background: rgba(0, 0, 0, 0.45);
+      border-color: rgba(255, 255, 255, 0.18);
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .total-pool {
+      font-size: 0.75rem;
+      color: #cbd5e1;
+      margin-top: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ================= PHỈNH CƯỢC & LỊCH SỬ CẦU ================= */
+    .bottom-dock {
+      width: 100%;
+      max-width: 960px;
+      padding: 4px 12px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .chips-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: rgba(6, 18, 13, 0.85);
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      border-radius: 22px;
+      padding: 10px 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+    }
+
+    .chip {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2.5px dashed rgba(255, 255, 255, 0.88);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.7rem;
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.65), inset 0 2px 5px rgba(255, 255, 255, 0.35);
+      transition: transform 0.15s, box-shadow 0.15s;
+      flex-shrink: 0;
+    }
+
+    .chip:hover { transform: translateY(-3px); }
+    .chip.selected {
+      transform: translateY(-4px) scale(1.1);
+      box-shadow: 0 0 0 2.5px var(--gold-light), 0 6px 14px rgba(0, 0, 0, 0.85);
+    }
+
+    .chip.c-10k { background: radial-gradient(circle, #2563eb, #1e3a8a); }
+    .chip.c-50k { background: radial-gradient(circle, #16a34a, #14532d); }
+    .chip.c-100k { background: radial-gradient(circle, #9333ea, #581c87); }
+    .chip.c-500k { background: radial-gradient(circle, #ea580c, #7c2d12); }
+    .chip.c-1m { background: radial-gradient(circle, #dc2626, #7f1d1d); }
+    .chip.c-5m { background: radial-gradient(circle, #0d9488, #115e59); }
+    .chip.c-all { background: radial-gradient(circle, #fde047, #b45309); color: #1c0508; font-size: 0.62rem; }
+
+    .action-btns {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: 4px;
+    }
+
+    /* Bảng lịch sử cầu (Soi cầu) */
+    .history-card {
+      background: linear-gradient(180deg, rgba(10, 26, 19, 0.94), rgba(4, 12, 9, 0.96));
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      border-radius: 20px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(254, 240, 138, 0.16);
+    }
+
+    .history-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .history-legend {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 0.78rem;
+      color: var(--gold-light);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.73rem;
+      color: #e2e8f0;
+    }
+
+    .legend-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .legend-dot.tai {
+      background: radial-gradient(circle at 35% 30%, #fef08a, #f59e0b 65%, #b45309);
+      box-shadow: 0 0 6px rgba(250, 204, 21, 0.7);
+    }
+    .legend-dot.xiu {
+      background: radial-gradient(circle at 35% 30%, #93c5fd, #2563eb 65%, #1e3a8a);
+      box-shadow: 0 0 6px rgba(59, 130, 246, 0.7);
+    }
+
+    .history-stats-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .stat-tai { color: #fde047; }
+    .stat-xiu { color: #60a5fa; }
+
+    .history-dots {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 8px;
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      min-height: 52px;
+    }
+
+    .dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.84rem;
+      line-height: 1;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.18s ease;
+      font-variant-numeric: tabular-nums;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+      flex-shrink: 0;
+    }
+
+    .dot::after {
+      content: '';
+      position: absolute;
+      top: 2px;
+      left: 6px;
+      width: 12px;
+      height: 5px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.48);
+      transform: rotate(-18deg);
+      pointer-events: none;
+    }
+
+    .dot:hover {
+      transform: scale(1.15);
+      z-index: 5;
+    }
+
+    .dot.tai {
+      background: radial-gradient(circle at 32% 28%, #fef9c3 0%, #facc15 35%, #d97706 78%, #92400e 100%);
+      color: #2b1300;
+      border-color: #fef08a;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6), inset 0 -2px 5px rgba(120, 53, 15, 0.55);
+    }
+
+    .dot.xiu {
+      background: radial-gradient(circle at 32% 28%, #dbeafe 0%, #3b82f6 38%, #1d4ed8 78%, #1e3a8a 100%);
+      color: #ffffff;
+      border-color: #93c5fd;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6), inset 0 -2px 5px rgba(23, 37, 84, 0.65);
+    }
+
+    .dot.latest {
+      animation: latestPulse 1.3s ease-in-out infinite;
+    }
+
+    @keyframes latestPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 2px rgba(254, 240, 138, 0.95), 0 0 12px rgba(250, 204, 21, 0.75);
+      }
+      50% {
+        box-shadow: 0 0 0 4px rgba(254, 240, 138, 0.25), 0 0 18px rgba(250, 204, 21, 0.95);
+      }
+    }
+
+    /* Tooltip chi tiết khi rê chuột/chạm vào icon cầu */
+    .history-tooltip {
+      font-size: 0.75rem;
+      color: var(--gold-light);
+      background: rgba(0, 0, 0, 0.48);
+      border: 1px dashed rgba(212, 175, 55, 0.4);
+      border-radius: 10px;
+      padding: 6px 12px;
+      text-align: center;
+      min-height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Toast thông báo thay thế alert */
+    .toast-box {
+      position: fixed;
+      top: 72px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-18px);
+      background: rgba(4, 14, 10, 0.95);
+      border: 1.5px solid var(--gold-main);
+      color: var(--gold-light);
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.85);
+      z-index: 120;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.28s ease;
+    }
+
+    .toast-box.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ================= AUTH GATE & MODALS ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 7, 5, 0.88);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 200;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      width: 100%;
+      max-width: 520px;
+      background: linear-gradient(180deg, #0d291e 0%, #06130e 100%);
+      border: 2px solid var(--gold-main);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.92), inset 0 1px 0 rgba(254, 240, 138, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      padding-bottom: 10px;
+    }
+
+    .modal-title {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--gold-light);
+      letter-spacing: 0.6px;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 999px;
+      width: 30px;
+      height: 30px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .tab-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: rgba(0, 0, 0, 0.35);
+      color: #cbd5e1;
+      font-weight: 800;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #facc15, #b4861e);
+      color: #06150f;
+      border-color: #fef08a;
+    }
+
+    .tab-row.three {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tab-row.three .tab-btn {
+      font-size: 0.74rem;
+      padding: 8px 6px;
+      letter-spacing: 0.2px;
+    }
+
+    .dep-panel {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .dep-panel.active {
+      display: flex;
+    }
+
+    #qrSection {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #qrSection.open {
+      display: flex;
+    }
+
+    .maint-box {
+      background: rgba(234, 88, 12, 0.12);
+      border: 1.5px dashed rgba(251, 146, 60, 0.7);
+      border-radius: 16px;
+      padding: 22px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+      color: #fed7aa;
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+
+    .maint-box .maint-icon {
+      font-size: 2.4rem;
+      line-height: 1;
+    }
+
+    .maint-box strong {
+      color: #fdba74;
+      font-size: 0.98rem;
+      letter-spacing: 0.8px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field-label {
+      font-size: 0.76rem;
+      color: #cbd5e1;
+      font-weight: 700;
+    }
+
+    .field-input, .field-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      background: rgba(3, 10, 7, 0.9);
+      color: #f8fafc;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .field-input:focus, .field-select:focus {
+      border-color: #fef08a;
+    }
+
+    .btn-gold {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 14px;
+      border: none;
+      background: linear-gradient(135deg, #fef08a, #d4af37 55%, #9a7414);
+      color: #071911;
+      font-weight: 900;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-gold:active { transform: scale(0.98); }
+
+    .bank-box {
+      background: rgba(0, 0, 0, 0.45);
+      border: 1.5px dashed rgba(250, 204, 21, 0.65);
+      border-radius: 16px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.84rem;
+    }
+
+    .bank-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+
+    .preset-btn {
+      padding: 8px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      background: rgba(0, 0, 0, 0.35);
+      color: var(--gold-light);
+      font-weight: 800;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .preset-btn.active {
+      background: rgba(212, 175, 55, 0.28);
+      border-color: #fef08a;
+    }
+
+    .badge-count {
+      background: #ef4444;
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 900;
+      padding: 1px 6px;
+      border-radius: 999px;
+      margin-left: 2px;
+    }
+
+    .warn-box {
+      background: rgba(190, 18, 60, 0.22);
+      border: 1px solid rgba(251, 113, 133, 0.65);
+      color: #fecdd3;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.8rem;
+      line-height: 1.4;
+    }
+
+    .mail-item, .tx-item {
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 14px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.82rem;
+    }
+
+    .mail-item.unread { border-color: #fef08a; }
+
+    .code-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(250, 204, 21, 0.16);
+      border: 1px solid #fef08a;
+      color: #fef08a;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .auth-error {
+      color: #fda4af;
+      font-size: 0.8rem;
+      font-weight: 700;
+      min-height: 18px;
+    }
+
+    .qr-card {
+      background: #ffffff;
+      color: #1e1b4b;
+      border-radius: 18px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid var(--gold-main);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+    }
+
+    .qr-head {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .qr-canvas-wrap {
+      width: 196px;
+      height: 196px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      background: #fff;
+    }
+
+    .qr-canvas-wrap canvas,
+    .qr-canvas-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    @media (max-width: 520px) {
+      .brand h1 { font-size: 1.05rem; }
+      .zone-title { font-size: 1.85rem; }
+      .bet-zone { min-height: 146px; padding: 14px 8px; }
+      .plate-arena { width: 204px; height: 204px; }
+      .plate { width: 198px; height: 198px; }
+      .plate-inner-ring { width: 148px; height: 148px; }
+      .bowl { width: 172px; height: 172px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-logo">TX</div>
+      <div>
+        <h1>BOY88.CLUB</h1>
+        <div class="brand-sub">uy tín - bảo mật • Chào mừng bạn</div>
+      </div>
+    </div>
+
+    <div class="top-controls">
+      <div class="session-pill" id="sessionEl">PHIÊN #1</div>
+      <div class="balance-box">
+        <span style="font-size:0.74rem; color:#cbd5e1;" id="accountTagEl">Khách</span>
+        <span style="opacity:0.35;">•</span>
+        <span style="font-size:0.74rem; color:#cbd5e1;">Số dư:</span>
+        <span class="balance-val" id="balanceEl">0đ</span>
+      </div>
+      <button class="btn-mini" id="depositOpenBtn" title="Nạp tiền">💳 Nạp</button>
+      <button class="btn-mini dark" id="withdrawOpenBtn" title="Rút tiền">💸 Rút</button>
+      <button class="btn-mini dark" id="mailOpenBtn" title="Hòm thư">
+        ✉️ Thư <span class="badge-count" id="mailBadgeEl" style="display:none;">0</span>
+      </button>
+      <button class="btn-mini dark" id="historyOpenBtn" title="Lịch sử nạp & rút">📜 Lịch sử</button>
+      <button class="btn-mini dark" id="logoutBtn" title="Đăng xuất / Đổi tài khoản">Đăng xuất</button>
+      <button
+        class="hand-toggle-btn"
+        id="handModeBtn"
+        title="Bấm để bật/tắt giữa Tự mở bát và Tự nặn bát"
+        aria-pressed="false"
+      >
+        <span class="hand-icon">✋</span>
+        <span class="hand-label" id="handLabel">Tự mở bát</span>
+      </button>
+      <button class="btn-mini dark" id="soundToggleBtn" title="Bật/tắt âm thanh">🔊</button>
+      <button class="btn-mini" id="downloadBtn" title="Tải toàn bộ game về máy">⬇ Tải file HTML</button>
+    </div>
+  </header>
+
+  <!-- Toast thông báo -->
+  <div class="toast-box" id="toastBox">Thông báo</div>
+
+  <!-- Modal Đăng ký / Đăng nhập -->
+  <div class="modal-backdrop open" id="authModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">BOY88.CLUB • TÀI KHOẢN</div>
+      </div>
+      <div class="tab-row">
+        <button class="tab-btn active" id="tabLoginBtn" type="button">Đăng nhập</button>
+        <button class="tab-btn" id="tabRegisterBtn" type="button">Đăng ký</button>
+      </div>
+      <form id="authForm" style="display:flex; flex-direction:column; gap:10px;">
+        <div class="field-group">
+          <label class="field-label" for="authUser">Tên đăng nhập</label>
+          <input class="field-input" id="authUser" type="text" required minlength="3" placeholder="VD: boy88_user" />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="authPass">Mật khẩu</label>
+          <input class="field-input" id="authPass" type="password" required minlength="4" placeholder="Nhập mật khẩu" />
+        </div>
+        <div class="auth-error" id="authError"></div>
+        <button class="btn-gold" id="authSubmitBtn" type="submit">Đăng nhập vào game</button>
+      </form>
+      <div style="font-size:0.75rem; color:#94a3b8; text-align:center;">
+        Vui lòng đăng kí để được tham gia cùng nhiều ưu đãi
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Đặt tên nhân vật sau khi đăng ký -->
+  <div class="modal-backdrop" id="characterModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">🎭 ĐẶT TÊN NHÂN VẬT</div>
+      </div>
+      <div style="font-size:0.82rem; color:#cbd5e1;">
+        Vui lòng đặt tên nhân vật để hoàn tất đăng ký và vào bàn chơi BOY88.CLUB.
+      </div>
+      <form id="characterForm" style="display:flex; flex-direction:column; gap:10px;">
+        <div class="field-group">
+          <label class="field-label" for="characterNameInput">Tên nhân vật</label>
+          <input class="field-input" id="characterNameInput" type="text" required minlength="2" maxlength="18" placeholder="VD: ĐạiGiaTX" />
+        </div>
+        <div class="auth-error" id="characterError"></div>
+        <button class="btn-gold" type="submit">Xác nhận &amp; Vào game</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Nạp tiền -->
+  <div class="modal-backdrop" id="depositModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">💳 NẠP TIỀN</div>
+        <button class="modal-close" data-close="depositModal">✕</button>
+      </div>
+
+      <div class="tab-row three">
+        <button class="tab-btn active" id="depTabQr" type="button">🏦 QR BANK</button>
+        <button class="tab-btn" id="depTabCard" type="button">🎴 THẺ CÀO</button>
+        <button class="tab-btn" id="depTabGift" type="button">🎁 GIFCODE</button>
+      </div>
+
+      <!-- Panel QR BANK -->
+      <div class="dep-panel active" id="depPanelQr">
+        <div class="preset-grid" id="depositPresets">
+          <button class="preset-btn" data-amt="50000">50K</button>
+          <button class="preset-btn active" data-amt="100000">100K</button>
+          <button class="preset-btn" data-amt="200000">200K</button>
+          <button class="preset-btn" data-amt="500000">500K</button>
+          <button class="preset-btn" data-amt="1000000">1M</button>
+          <button class="preset-btn" data-amt="5000000">5M</button>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="depositAmountInput">Số tiền nạp (VNĐ) — tối thiểu 20.000đ, tối đa 5.000.000đ</label>
+          <input class="field-input" id="depositAmountInput" type="number" min="20000" max="5000000" step="10000" value="100000" placeholder="Nhập số tiền từ 20.000đ đến 5.000.000đ" />
+        </div>
+        <button class="btn-gold" id="genDepositBtn" type="button">💵 NẠP TIỀN</button>
+
+        <div id="qrSection">
+          <div class="qr-card">
+            <div class="qr-head">
+              <span style="color:#6d28d9;">TPBank • VIETQR</span>
+              <span style="color:#0f172a;">DAO MAI DUY LOI</span>
+            </div>
+            <div class="qr-canvas-wrap" id="qrContainer">
+              <canvas id="vietQrCanvas" width="240" height="240"></canvas>
+              <img id="customQrImg" alt="QR TPBank" style="display:none;" />
+            </div>
+            <div style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:0.74rem;">
+              <span style="color:#475569;">1000 6549 202 • napas 247</span>
+              <label class="btn-mini dark" style="cursor:pointer; padding:4px 9px;">
+                Đổi ảnh QR
+                <input type="file" id="qrUploadInput" accept="image/*" style="display:none;" />
+              </label>
+            </div>
+          </div>
+          <div class="bank-box">
+            <div class="bank-row">
+              <span>Ngân hàng:</span>
+              <strong>TPBANK</strong>
+            </div>
+            <div class="bank-row">
+              <span>Chủ tài khoản:</span>
+              <strong>DAO MAI DUY LOI</strong>
+            </div>
+            <div class="bank-row">
+              <span>Số tài khoản:</span>
+              <strong id="depositAccNum">10006549202</strong>
+              <button class="btn-mini" id="copyAccBtn" type="button">Copy STK</button>
+            </div>
+            <div class="bank-row">
+              <span>Thời gian phiên nạp:</span>
+              <strong id="depositTimerEl" style="color:#fef08a;">05:00</strong>
+            </div>
+          </div>
+          <button class="btn-gold" id="confirmDepositBtn" type="button">Tôi đã chuyển khoản</button>
+          <p class="deposit-help" id="depositHelp">Sau khi chuyển khoản, nhấn nút trên để tạo yêu cầu xác nhận. Tiền chỉ được cộng sau khi hệ thống ngân hàng xác thực giao dịch. Nếu sau 5 phút chưa nhận được tiền, vui lòng liên hệ admin.</p>
+        </div>
+      </div>
+
+      <!-- Panel THẺ CÀO (đang bảo trì) -->
+      <div class="dep-panel" id="depPanelCard">
+        <div class="maint-box">
+          <div class="maint-icon">🚧</div>
+          <strong>THẺ CÀO ĐANG BẢO TRÌ</strong>
+          <div>Tính năng nạp thẻ cào (Viettel, Mobifone, Vinaphone...) tạm ngừng bảo trì.</div>
+          <div>Vui lòng chọn <strong>QR BANK</strong> để chuyển khoản hoặc nhập <strong>GIFCODE</strong> để nhận thưởng!</div>
+        </div>
+      </div>
+
+      <!-- Panel GIFCODE -->
+      <div class="dep-panel" id="depPanelGift">
+        <div class="field-group">
+          <label class="field-label" for="giftInput">Mã giftcode từ Hòm thư</label>
+          <input class="field-input" id="giftInput" type="text" placeholder="Nhập BOY88TANTHU20K" />
+        </div>
+        <button class="btn-gold" id="redeemGiftBtn" type="button">Nhận 20.000đ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Rút tiền -->
+  <div class="modal-backdrop" id="withdrawModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">💸 RÚT TIỀN</div>
+        <button class="modal-close" data-close="withdrawModal">✕</button>
+      </div>
+      <div class="warn-box" id="turnoverNoticeEl"></div>
+      <div class="field-group">
+        <label class="field-label" for="wdBankSelect">Ngân hàng nhận</label>
+        <select class="field-select" id="wdBankSelect">
+          <option value="TPBANK">TPBANK</option>
+          <option value="MBBANK">MBBANK</option>
+          <option value="VIETCOMBANK">VIETCOMBANK</option>
+          <option value="BIDV">BIDV</option>
+          <option value="TECHCOMBANK">TECHCOMBANK</option>
+          <option value="SACOMBANK">SACOMBANK</option>
+          <option value="VPBANK">VPBANK</option>
+          <option value="ACB">ACB</option>
+          <option value="VIB">VIB</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="wdAccountInput">Số tài khoản</label>
+        <input class="field-input" id="wdAccountInput" type="text" placeholder="Nhập số tài khoản nhận" />
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="wdNameInput">Tên người nhận</label>
+        <input class="field-input" id="wdNameInput" type="text" placeholder="VD: NGUYEN VAN A" />
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="wdAmountInput">Số tiền rút (VNĐ)</label>
+        <input class="field-input" id="wdAmountInput" type="number" min="150000" step="10000" placeholder="Rút tối thiểu 150.000đ (150K)" />
+        <div class="field-label" id="wdMinHintEl" style="color:#fde047;">Rút tối thiểu 150.000đ (150K)</div>
+      </div>
+      <div class="auth-error" id="wdFeedbackEl"></div>
+      <button class="btn-gold" id="submitWithdrawBtn" type="button">Xác nhận rút tiền</button>
+    </div>
+  </div>
+
+  <!-- Modal Hòm thư -->
+  <div class="modal-backdrop" id="mailModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">✉️ HÒM THƯ THÔNG BÁO</div>
+        <button class="modal-close" data-close="mailModal">✕</button>
+      </div>
+      <div id="mailListEl" style="display:flex; flex-direction:column; gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- Modal Lịch sử nạp & rút -->
+  <div class="modal-backdrop" id="historyModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">📜 LỊCH SỬ NẠP & RÚT</div>
+        <button class="modal-close" data-close="historyModal">✕</button>
+      </div>
+      <div class="tab-row">
+        <button class="tab-btn active" id="histDepTab" type="button">Lịch sử nạp</button>
+        <button class="tab-btn" id="histWdTab" type="button">Lịch sử rút</button>
+      </div>
+      <div id="historyListEl" style="display:flex; flex-direction:column; gap:8px;"></div>
+    </div>
+  </div>
+
+  <!-- Bàn chơi chính (Màn hình dọc) -->
+  <main class="game-table-wrap">
+    <section class="game-table">
+      <!-- Khu vực đĩa & bát sứ -->
+      <div class="center-stage">
+        <div class="timer-pill">
+          <span id="phaseLabel">ĐANG ĐẶT CƯỢC</span>
+          <span class="timer-num" id="timerEl">20</span>
+        </div>
+
+        <div class="plate-arena">
+          <div class="plate">
+            <div class="plate-inner-ring">
+              <div class="dice-scene" id="diceScene"></div>
+            </div>
+          </div>
+          <div class="win-float-layer" id="winFloatLayer" aria-live="polite"></div>
+
+          <div class="bowl" id="bowlEl">
+            <div class="bowl-ring">
+              <div class="bowl-crest">BOY88<br/>TX</div>
+            </div>
+            <div class="bowl-hint" id="bowlHint">Đợi xóc xong để nặn</div>
+          </div>
+        </div>
+
+        <div class="result-banner" id="resultBanner">Mời chọn phỉnh và đặt cược!</div>
+      </div>
+
+      <!-- 2 cửa cược song song -->
+      <div class="bet-grid">
+        <div class="bet-zone tai" id="zoneTai" onclick="placeBet('TAI')">
+          <div class="zone-title">TÀI</div>
+          <div class="zone-range">Tổng điểm 11 – 18</div>
+          <div class="zone-odds">Thưởng 1 : 1</div>
+          <div class="my-bet-badge empty" id="betTaiEl">0</div>
+          <div class="total-pool" id="poolTaiEl">Cả bàn: 0</div>
+        </div>
+
+        <div class="bet-zone xiu" id="zoneXiu" onclick="placeBet('XIU')">
+          <div class="zone-title">XỈU</div>
+          <div class="zone-range">Tổng điểm 3 – 10</div>
+          <div class="zone-odds">Thưởng 1 : 1</div>
+          <div class="my-bet-badge empty" id="betXiuEl">0</div>
+          <div class="total-pool" id="poolXiuEl">Cả bàn: 0</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Phỉnh cược & Lịch sử cầu -->
+  <footer class="bottom-dock">
+    <div class="chips-bar" id="chipsBar">
+      <div class="chip c-10k selected" data-val="10000">10K</div>
+      <div class="chip c-50k" data-val="50000">50K</div>
+      <div class="chip c-100k" data-val="100000">100K</div>
+      <div class="chip c-500k" data-val="500000">500K</div>
+      <div class="chip c-1m" data-val="1000000">1M</div>
+      <div class="chip c-5m" data-val="5000000">5M</div>
+      <div class="chip c-all" data-val="ALL">Tất tay</div>
+      <div class="action-btns">
+        <button class="btn-mini dark" id="rebetBtn">↺ Cược lại</button>
+        <button class="btn-mini dark" id="clearBetBtn">Xóa cược</button>
+      </div>
+    </div>
+
+    <div class="history-card">
+      <div class="history-header">
+        <div class="history-legend">
+          <span>SOI CẦU</span>
+          <span class="legend-item"><span class="legend-dot tai"></span>Tài (11–18)</span>
+          <span class="legend-item"><span class="legend-dot xiu"></span>Xỉu (3–10)</span>
+        </div>
+        <div class="history-stats-badge" id="historyStats">
+          <span class="stat-tai">Tài: 0</span>
+          <span style="opacity:0.35">|</span>
+          <span class="stat-xiu">Xỉu: 0</span>
+        </div>
+      </div>
+      <div class="history-dots" id="historyDots"></div>
+      <div class="history-tooltip" id="historyTooltip">Rê chuột hoặc chạm vào một phiên bất kỳ để xem chi tiết</div>
+    </div>
+  </footer>
+
+  <script>
+    // =====================================================
+    // 1. TRẠNG THÁI GAME
+    // =====================================================
+    const state = {
+      balance: 0,
+      selectedChip: 10000,
+      bets: { TAI: 0, XIU: 0 },
+      lastBets: { TAI: 0, XIU: 0 },
+      fakePool: { TAI: 0, XIU: 0 },
+      sessionNumber: 1,
+      phase: 'BETTING', // BETTING | SHAKING | REVEAL | RESULT
+      timeLeft: 20,
+      timerId: null,
+      autoOpen: true,
+      soundOn: true,
+      dice: [1, 2, 3],
+      history: [],
+      bowlRevealed: false,
+      currentUser: null,
+      depositTimerSec: 300,
+      depositTimerId: null
+    };
+
+    const FACE_ROTATIONS = {
+      1: 'rotateX(0deg) rotateY(0deg)',
+      2: 'rotateX(0deg) rotateY(-90deg)',
+      3: 'rotateX(-90deg) rotateY(0deg)',
+      4: 'rotateX(90deg) rotateY(0deg)',
+      5: 'rotateX(0deg) rotateY(90deg)',
+      6: 'rotateX(0deg) rotateY(180deg)'
+    };
+
+    const PIP_MAP = {
+      1: [4],
+      2: [0, 8],
+      3: [0, 4, 8],
+      4: [0, 2, 6, 8],
+      5: [0, 2, 4, 6, 8],
+      6: [0, 2, 3, 5, 6, 8]
+    };
+
+    // DOM Elements
+    const balanceEl = document.getElementById('balanceEl');
+    const betTaiEl = document.getElementById('betTaiEl');
+    const betXiuEl = document.getElementById('betXiuEl');
+    const poolTaiEl = document.getElementById('poolTaiEl');
+    const poolXiuEl = document.getElementById('poolXiuEl');
+    const sessionEl = document.getElementById('sessionEl');
+    const phaseLabel = document.getElementById('phaseLabel');
+    const timerEl = document.getElementById('timerEl');
+    const bowlEl = document.getElementById('bowlEl');
+    const bowlHint = document.getElementById('bowlHint');
+    const resultBanner = document.getElementById('resultBanner');
+    const historyDots = document.getElementById('historyDots');
+    const historyStats = document.getElementById('historyStats');
+    const historyTooltip = document.getElementById('historyTooltip');
+    const toastBox = document.getElementById('toastBox');
+    const accountTagEl = document.getElementById('accountTagEl');
+    const mailBadgeEl = document.getElementById('mailBadgeEl');
+
+    // =====================================================
+    // 1B. HỆ THỐNG TÀI KHOẢN, VÍ, HÒM THƯ & LỊCH SỬ (LOCALSTORAGE)
+    // =====================================================
+    const ACCOUNTS_KEY = 'boy88_tx_accounts_v1';
+    const SESSION_USER_KEY = 'boy88_tx_active_user_v1';
+    const WELCOME_GIFT_CODE = 'BOY88TANTHU20K';
+    const WELCOME_GIFT_AMOUNT = 20000;
+
+    function hashPassword(pw) {
+      let h = 2166136261;
+      for (let i = 0; i < pw.length; i++) {
+        h ^= pw.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0).toString(16);
+    }
+
+    function loadAccounts() {
+      try {
+        return JSON.parse(localStorage.getItem(ACCOUNTS_KEY) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function saveAccounts(accounts) {
+      localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
+    }
+
+    function getActiveAccount() {
+      if (!state.currentUser) return null;
+      const accounts = loadAccounts();
+      return accounts[state.currentUser] || null;
+    }
+
+    function updateActiveAccount(mutator) {
+      if (!state.currentUser) return null;
+      const accounts = loadAccounts();
+      const acc = accounts[state.currentUser];
+      if (!acc) return null;
+      mutator(acc);
+      accounts[state.currentUser] = acc;
+      saveAccounts(accounts);
+      syncStateFromAccount(acc);
+      return acc;
+    }
+
+    function syncStateFromAccount(acc) {
+      if (!acc) {
+        state.balance = 0;
+        accountTagEl.textContent = 'Khách';
+        mailBadgeEl.style.display = 'none';
+        updateUI();
+        return;
+      }
+      state.balance = Number(acc.balance || 0);
+      accountTagEl.textContent = acc.characterName ? `${acc.characterName} (${acc.username})` : acc.username;
+      const unread = (acc.mails || []).filter(m => !m.read).length;
+      mailBadgeEl.textContent = String(unread);
+      mailBadgeEl.style.display = unread > 0 ? 'inline-block' : 'none';
+      updateUI();
+    }
+
+    function renderVietQrCanvas() {
+      const canvas = document.getElementById('vietQrCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const size = 240;
+      const modules = 29;
+      const pad = 16;
+      const cell = (size - pad * 2) / modules;
+
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, size, size);
+
+      const drawFinder = (gx, gy) => {
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(pad + gx * cell, pad + gy * cell, cell * 7, cell * 7);
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(pad + (gx + 1) * cell, pad + (gy + 1) * cell, cell * 5, cell * 5);
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(pad + (gx + 2) * cell, pad + (gy + 2) * cell, cell * 3, cell * 3);
+      };
+
+      drawFinder(0, 0);
+      drawFinder(modules - 7, 0);
+      drawFinder(0, modules - 7);
+
+      const payload = 'VIETQR|TPBANK|10006549202|DAO MAI DUY LOI|BOY88.CLUB';
+      let seed = 2166136261;
+      for (let i = 0; i < payload.length; i++) {
+        seed ^= payload.charCodeAt(i);
+        seed = Math.imul(seed, 16777619);
+      }
+
+      ctx.fillStyle = '#0f172a';
+      for (let y = 0; y < modules; y++) {
+        for (let x = 0; x < modules; x++) {
+          const inTL = x < 8 && y < 8;
+          const inTR = x >= modules - 8 && y < 8;
+          const inBL = x < 8 && y >= modules - 8;
+          const inCenter = x >= 11 && x <= 17 && y >= 11 && y <= 17;
+          if (inTL || inTR || inBL || inCenter) continue;
+          seed ^= (x * 73856093) ^ (y * 19349663);
+          seed = Math.imul(seed, 1664525) + 1013904223;
+          if ((seed >>> 0) % 100 < 47) {
+            ctx.fillRect(pad + x * cell, pad + y * cell, Math.ceil(cell * 0.92), Math.ceil(cell * 0.92));
+          }
+        }
+      }
+
+      // TPBank orange triangle emblem in center
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath();
+      ctx.arc(size / 2, size / 2, 24, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#ea580c';
+      ctx.beginPath();
+      ctx.moveTo(size / 2, size / 2 - 16);
+      ctx.lineTo(size / 2 + 16, size / 2 + 12);
+      ctx.lineTo(size / 2 - 16, size / 2 + 12);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    document.getElementById('qrUploadInput')?.addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = document.getElementById('customQrImg');
+        const canvas = document.getElementById('vietQrCanvas');
+        img.src = String(reader.result || '');
+        img.style.display = 'block';
+        canvas.style.display = 'none';
+        showToast('Đã gắn ảnh QR TPBank của bạn!');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function openModal(id) {
+      if (id === 'depositModal') renderVietQrCanvas();
+      document.getElementById(id)?.classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id)?.classList.remove('open');
+    }
+
+    document.querySelectorAll('[data-close]').forEach(btn => {
+      btn.addEventListener('click', () => closeModal(btn.getAttribute('data-close')));
+    });
+
+    // Auth tabs & form
+    let authMode = 'login';
+    const tabLoginBtn = document.getElementById('tabLoginBtn');
+    const tabRegisterBtn = document.getElementById('tabRegisterBtn');
+    const authSubmitBtn = document.getElementById('authSubmitBtn');
+    const authErrorEl = document.getElementById('authError');
+
+    tabLoginBtn.addEventListener('click', () => {
+      authMode = 'login';
+      tabLoginBtn.classList.add('active');
+      tabRegisterBtn.classList.remove('active');
+      authSubmitBtn.textContent = 'Đăng nhập vào game';
+      authErrorEl.textContent = '';
+    });
+
+    tabRegisterBtn.addEventListener('click', () => {
+      authMode = 'register';
+      tabRegisterBtn.classList.add('active');
+      tabLoginBtn.classList.remove('active');
+      authSubmitBtn.textContent = 'Đăng ký tài khoản (0đ)';
+      authErrorEl.textContent = '';
+    });
+
+    document.getElementById('authForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const username = document.getElementById('authUser').value.trim().toLowerCase();
+      const password = document.getElementById('authPass').value;
+      const accounts = loadAccounts();
+
+      if (authMode === 'register') {
+        if (accounts[username]) {
+          authErrorEl.textContent = 'Tên đăng nhập đã tồn tại!';
+          return;
+        }
+        accounts[username] = {
+          username,
+          passwordHash: hashPassword(password),
+          balance: 0,
+          totalDeposited: 0,
+          turnoverRequired: 0,
+          wageredSinceDeposit: 0,
+          redeemedCodes: [],
+          depositHistory: [],
+          withdrawHistory: [],
+          mails: [
+            {
+              id: 'welcome_' + Date.now(),
+              title: 'Chào mừng gia nhập BOY88.CLUB!',
+              body: 'Vui lòng đăng kí để được tham gia cùng nhiều ưu đãi. Tài khoản mới khởi tạo 0đ — sao chép mã BOY88TANTHU20K bên dưới, mở nút Nạp rồi chọn tab GIFCODE để nhập và nhận 20.000đ trải nghiệm.',
+              code: WELCOME_GIFT_CODE,
+              read: false,
+              createdAt: new Date().toLocaleString('vi-VN')
+            }
+          ]
+        };
+        saveAccounts(accounts);
+        state.currentUser = username;
+        localStorage.setItem(SESSION_USER_KEY, username);
+        syncStateFromAccount(accounts[username]);
+        closeModal('authModal');
+        document.getElementById('characterNameInput').value = '';
+        document.getElementById('characterError').textContent = '';
+        openModal('characterModal');
+        showToast('Đăng ký thành công! Vui lòng đặt tên nhân vật.');
+        return;
+      }
+
+      const acc = accounts[username];
+      if (!acc || acc.passwordHash !== hashPassword(password)) {
+        authErrorEl.textContent = 'Sai tên đăng nhập hoặc mật khẩu!';
+        return;
+      }
+      state.currentUser = username;
+      localStorage.setItem(SESSION_USER_KEY, username);
+      syncStateFromAccount(acc);
+      closeModal('authModal');
+      if (!acc.characterName) {
+        openModal('characterModal');
+      } else {
+        showToast(`Chào mừng ${acc.characterName} quay lại BOY88.CLUB!`);
+      }
+    });
+
+    document.getElementById('characterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const charName = document.getElementById('characterNameInput').value.trim();
+      if (charName.length < 2) {
+        document.getElementById('characterError').textContent = 'Tên nhân vật tối thiểu 2 ký tự!';
+        return;
+      }
+      updateActiveAccount(acc => {
+        acc.characterName = charName;
+      });
+      closeModal('characterModal');
+      showToast(`Chào mừng nhân vật ${charName}! Vào Hòm thư lấy mã BOY88TANTHU20K.`);
+    });
+
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      state.currentUser = null;
+      localStorage.removeItem(SESSION_USER_KEY);
+      syncStateFromAccount(null);
+      authErrorEl.textContent = '';
+      openModal('authModal');
+    });
+
+    // Deposit modal (QR BANK / THẺ CÀO / GIFCODE; 5-minute timer + TPBANK DAO MAI DUY LOI 10006549202)
+    const DEPOSIT_MIN = 20000;
+    const DEPOSIT_MAX = 5000000;
+
+    function switchDepositTab(tab) {
+      const panels = { qr: 'depPanelQr', card: 'depPanelCard', gift: 'depPanelGift' };
+      const btns = { qr: 'depTabQr', card: 'depTabCard', gift: 'depTabGift' };
+      Object.keys(panels).forEach(k => {
+        document.getElementById(panels[k]).classList.toggle('active', k === tab);
+        document.getElementById(btns[k]).classList.toggle('active', k === tab);
+      });
+    }
+
+    document.getElementById('depTabQr').addEventListener('click', () => switchDepositTab('qr'));
+    document.getElementById('depTabCard').addEventListener('click', () => switchDepositTab('card'));
+    document.getElementById('depTabGift').addEventListener('click', () => switchDepositTab('gift'));
+
+    function resetDepositModal() {
+      switchDepositTab('qr');
+      document.getElementById('qrSection').classList.remove('open');
+      document.getElementById('confirmDepositBtn').disabled = false;
+      document.getElementById('confirmDepositBtn').textContent = 'Tôi đã chuyển khoản';
+      document.getElementById('depositHelp').textContent = 'Sau khi chuyển khoản, nhấn nút trên để tạo yêu cầu xác nhận. Tiền chỉ được cộng sau khi hệ thống ngân hàng xác thực giao dịch. Nếu sau 5 phút chưa nhận được tiền, vui lòng liên hệ admin.';
+      clearInterval(state.depositTimerId);
+    }
+
+    function startDepositTimer() {
+      clearInterval(state.depositTimerId);
+      state.depositTimerSec = 300;
+      const renderTimer = () => {
+        const m = String(Math.floor(state.depositTimerSec / 60)).padStart(2, '0');
+        const s = String(state.depositTimerSec % 60).padStart(2, '0');
+        document.getElementById('depositTimerEl').textContent = `${m}:${s}`;
+      };
+      renderTimer();
+      state.depositTimerId = setInterval(() => {
+        state.depositTimerSec--;
+        if (state.depositTimerSec <= 0) {
+          clearInterval(state.depositTimerId);
+          document.getElementById('depositTimerEl').textContent = '00:00';
+          document.getElementById('depositHelp').textContent = 'Đã quá 5 phút. Nếu giao dịch chưa được xác nhận/cộng tiền, vui lòng gửi mã yêu cầu trong lịch sử nạp cho admin để kiểm tra.';
+          showToast('Đã quá 5 phút: vui lòng liên hệ admin nếu chưa nhận được tiền.');
+          return;
+        }
+        renderTimer();
+      }, 1000);
+    }
+
+    document.getElementById('depositOpenBtn').addEventListener('click', () => {
+      if (!state.currentUser) { openModal('authModal'); return; }
+      resetDepositModal();
+      openModal('depositModal');
+    });
+
+    document.querySelectorAll('#depositPresets .preset-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#depositPresets .preset-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('depositAmountInput').value = btn.getAttribute('data-amt') || '100000';
+      });
+    });
+
+    document.getElementById('genDepositBtn').addEventListener('click', () => {
+      const input = document.getElementById('depositAmountInput');
+      const amount = Number(input.value || 0);
+      if (!amount || amount < DEPOSIT_MIN) {
+        showToast(`Số tiền nạp tối thiểu ${fmt(DEPOSIT_MIN)}đ!`);
+        input.focus();
+        return;
+      }
+      if (amount > DEPOSIT_MAX) {
+        showToast(`Số tiền nạp tối đa ${fmt(DEPOSIT_MAX)}đ!`);
+        input.focus();
+        return;
+      }
+      renderVietQrCanvas();
+      document.getElementById('qrSection').classList.add('open');
+      startDepositTimer();
+      showToast('Quét mã QR hoặc chuyển khoản đúng STK bên dưới!');
+      document.getElementById('qrSection').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    document.getElementById('copyAccBtn').addEventListener('click', () => {
+      const stk = document.getElementById('depositAccNum').textContent.trim();
+      const ta = document.createElement('textarea');
+      ta.value = stk;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('Đã copy STK TPBank 10006549202!');
+    });
+
+    document.getElementById('confirmDepositBtn').addEventListener('click', () => {
+      const amount = Number(document.getElementById('depositAmountInput').value || 0);
+      if (!amount || amount < DEPOSIT_MIN || amount > DEPOSIT_MAX) {
+        showToast(`Số tiền nạp hợp lệ từ ${fmt(DEPOSIT_MIN)}đ đến ${fmt(DEPOSIT_MAX)}đ.`);
+        return;
+      }
+      const acc = getActiveAccount();
+      if (!acc) { openModal('authModal'); return; }
+      const ref = 'DEP' + Date.now().toString().slice(-8);
+      updateActiveAccount(a => {
+        a.depositHistory = a.depositHistory || [];
+        a.depositHistory.unshift({
+          ref, amount, bank: 'TPBANK • 10006549202',
+          recipient: 'DAO MAI DUY LOI', status: 'Chờ xác nhận chuyển khoản',
+          time: new Date().toLocaleString('vi-VN')
+        });
+        a.pendingDeposits = a.pendingDeposits || [];
+        a.pendingDeposits.push({ ref, amount, createdAt: Date.now(), status: 'pending' });
+      });
+      clearInterval(state.depositTimerId);
+      document.getElementById('depositHelp').textContent = `Đã tạo yêu cầu ${ref} trị giá ${fmt(amount)}đ. Hệ thống đang chờ ngân hàng xác nhận; số dư chưa thay đổi. Nếu sau 5 phút chưa được cộng tiền, hãy gửi mã ${ref} cho admin.`;
+      document.getElementById('confirmDepositBtn').disabled = true;
+      document.getElementById('confirmDepositBtn').textContent = 'Đã gửi yêu cầu';
+      showToast(`Đã gửi yêu cầu nạp ${ref}. Đang chờ xác nhận giao dịch.`);
+      renderTxHistory();
+    });
+
+    // Withdraw modal (must complete one wager round & balance >= 150,000 VND)
+    const MIN_WITHDRAW_AMOUNT = 150000;
+
+    function syncWithdrawModalState() {
+      const acc = getActiveAccount();
+      const balance = Number(acc?.balance || 0);
+      const needed = Math.max(0, Number(acc?.turnoverRequired || 0) - Number(acc?.wageredSinceDeposit || 0));
+      const notice = document.getElementById('turnoverNoticeEl');
+      const feedback = document.getElementById('wdFeedbackEl');
+      const submitBtn = document.getElementById('submitWithdrawBtn');
+      const amountInput = document.getElementById('wdAmountInput');
+
+      if (needed > 0) {
+        notice.textContent = `Chưa đủ 1 vòng cược! Bạn cần cược thêm ${fmt(needed)}đ nữa mới có thể rút tiền.`;
+      } else {
+        notice.textContent = `Đã đạt điều kiện vòng cược. Rút tối thiểu ${fmt(MIN_WITHDRAW_AMOUNT)}đ (150K).`;
+      }
+
+      if (balance < MIN_WITHDRAW_AMOUNT) {
+        feedback.textContent = 'số tiền không đủ';
+        submitBtn.disabled = true;
+        submitBtn.style.opacity = '0.55';
+        submitBtn.style.cursor = 'not-allowed';
+      } else {
+        feedback.textContent = '';
+        submitBtn.disabled = false;
+        submitBtn.style.opacity = '1';
+        submitBtn.style.cursor = 'pointer';
+        if (!amountInput.value || Number(amountInput.value) < MIN_WITHDRAW_AMOUNT) {
+          amountInput.value = String(MIN_WITHDRAW_AMOUNT);
+        }
+      }
+    }
+
+    document.getElementById('withdrawOpenBtn').addEventListener('click', () => {
+      if (!state.currentUser) { openModal('authModal'); return; }
+      syncWithdrawModalState();
+      openModal('withdrawModal');
+    });
+
+    document.getElementById('submitWithdrawBtn').addEventListener('click', () => {
+      const acc = getActiveAccount();
+      if (!acc) return;
+      const balance = Number(acc.balance || 0);
+      const feedback = document.getElementById('wdFeedbackEl');
+
+      if (balance < MIN_WITHDRAW_AMOUNT) {
+        feedback.textContent = 'số tiền không đủ';
+        syncWithdrawModalState();
+        showToast('số tiền không đủ');
+        return;
+      }
+
+      const needed = Math.max(0, Number(acc.turnoverRequired || 0) - Number(acc.wageredSinceDeposit || 0));
+      if (needed > 0) {
+        const msg = `Cần cược thêm ${fmt(needed)}đ (1 vòng cược (1 lần tiền nạp)) mới được rút!`;
+        feedback.textContent = msg;
+        showToast(msg);
+        return;
+      }
+
+      const bank = document.getElementById('wdBankSelect').value;
+      const accountNumber = document.getElementById('wdAccountInput').value.trim();
+      const recipientName = document.getElementById('wdNameInput').value.trim().toUpperCase();
+      const amount = Number(document.getElementById('wdAmountInput').value || 0);
+
+      if (!accountNumber || !recipientName) {
+        const msg = 'Vui lòng nhập đủ STK và tên người nhận!';
+        feedback.textContent = msg;
+        showToast(msg);
+        return;
+      }
+      if (amount < MIN_WITHDRAW_AMOUNT || amount > balance) {
+        feedback.textContent = 'số tiền không đủ';
+        showToast('số tiền không đủ');
+        return;
+      }
+
+      feedback.textContent = '';
+      const ref = 'WD' + Math.floor(100000 + Math.random() * 900000);
+      updateActiveAccount(a => {
+        a.balance = Number(a.balance || 0) - amount;
+        a.withdrawHistory = a.withdrawHistory || [];
+        a.withdrawHistory.unshift({
+          ref,
+          amount,
+          bank: `${bank} - ${accountNumber}`,
+          recipient: recipientName,
+          status: 'Đã duyệt',
+          time: new Date().toLocaleString('vi-VN')
+        });
+      });
+      closeModal('withdrawModal');
+      showToast(`Đã gửi lệnh rút ${fmt(amount)}đ về ${bank}!`);
+    });
+
+    // Mailbox modal
+    function renderMailbox() {
+      const acc = getActiveAccount();
+      const listEl = document.getElementById('mailListEl');
+      if (!acc || !(acc.mails || []).length) {
+        listEl.innerHTML = '<div class="mail-item">Chưa có thư nào.</div>';
+        return;
+      }
+      listEl.innerHTML = '';
+      acc.mails.forEach(m => {
+        const card = document.createElement('div');
+        card.className = 'mail-item' + (m.read ? '' : ' unread');
+        card.innerHTML = `
+          <div style="display:flex; justify-content:space-between; gap:8px;">
+            <strong>${m.title}</strong>
+            <span style="font-size:0.72rem; color:#94a3b8;">${m.createdAt}</span>
+          </div>
+          <div style="color:#e2e8f0;">${m.body}</div>
+          ${m.code ? `<div style="display:flex; align-items:center; gap:8px; margin-top:4px;">
+            <span class="code-pill">${m.code}</span>
+            <button class="btn-mini" data-copy-code="${m.code}">Copy mã</button>
+          </div>` : ''}
+        `;
+        listEl.appendChild(card);
+      });
+      listEl.querySelectorAll('[data-copy-code]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const code = btn.getAttribute('data-copy-code');
+          const ta = document.createElement('textarea');
+          ta.value = code;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(`Đã copy mã ${code}!`);
+        });
+      });
+    }
+
+    document.getElementById('mailOpenBtn').addEventListener('click', () => {
+      if (!state.currentUser) { openModal('authModal'); return; }
+      updateActiveAccount(a => {
+        (a.mails || []).forEach(m => { m.read = true; });
+      });
+      renderMailbox();
+      openModal('mailModal');
+    });
+
+    // Giftcode (tích hợp trong tab GIFCODE của modal Nạp tiền)
+    document.getElementById('redeemGiftBtn').addEventListener('click', () => {
+      const input = document.getElementById('giftInput');
+      const code = input.value.trim().toUpperCase();
+      const acc = getActiveAccount();
+      if (!acc) return;
+      if (!code) {
+        showToast('Vui lòng nhập mã giftcode!');
+        input.focus();
+        return;
+      }
+      if (code !== WELCOME_GIFT_CODE) {
+        showToast('Mã giftcode không hợp lệ! Hãy lấy BOY88TANTHU20K trong Hòm thư.');
+        return;
+      }
+      if ((acc.redeemedCodes || []).includes(code)) {
+        showToast('Tài khoản này đã nhận mã BOY88TANTHU20K rồi!');
+        return;
+      }
+      updateActiveAccount(a => {
+        a.redeemedCodes = a.redeemedCodes || [];
+        a.redeemedCodes.push(code);
+        a.balance = Number(a.balance || 0) + WELCOME_GIFT_AMOUNT;
+      });
+      input.value = '';
+      closeModal('depositModal');
+      playWinSound();
+      showToast('Nhận thành công +20.000đ từ Giftcode BOY88TANTHU20K!');
+    });
+
+    // History modal (Deposit & Withdraw)
+    let historyTab = 'deposit';
+    function renderTxHistory() {
+      const acc = getActiveAccount();
+      const listEl = document.getElementById('historyListEl');
+      if (!acc) return;
+      const items = historyTab === 'deposit' ? (acc.depositHistory || []) : (acc.withdrawHistory || []);
+      if (!items.length) {
+        listEl.innerHTML = `<div class="tx-item">Chưa có ${historyTab === 'deposit' ? 'lịch sử nạp' : 'lịch sử rút'}.</div>`;
+        return;
+      }
+      listEl.innerHTML = items.map(it => `
+        <div class="tx-item">
+          <div style="display:flex; justify-content:space-between;">
+            <strong>${it.ref} • ${fmt(it.amount)}đ</strong>
+            <span style="color:#86efac;">${it.status}</span>
+          </div>
+          <div style="color:#cbd5e1;">${it.bank}${it.recipient ? ' • ' + it.recipient : ''}</div>
+          <div style="font-size:0.72rem; color:#94a3b8;">${it.time}</div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('historyOpenBtn').addEventListener('click', () => {
+      if (!state.currentUser) { openModal('authModal'); return; }
+      historyTab = 'deposit';
+      document.getElementById('histDepTab').classList.add('active');
+      document.getElementById('histWdTab').classList.remove('active');
+      renderTxHistory();
+      openModal('historyModal');
+    });
+
+    document.getElementById('histDepTab').addEventListener('click', () => {
+      historyTab = 'deposit';
+      document.getElementById('histDepTab').classList.add('active');
+      document.getElementById('histWdTab').classList.remove('active');
+      renderTxHistory();
+    });
+
+    document.getElementById('histWdTab').addEventListener('click', () => {
+      historyTab = 'withdraw';
+      document.getElementById('histWdTab').classList.add('active');
+      document.getElementById('histDepTab').classList.remove('active');
+      renderTxHistory();
+    });
+
+    // =====================================================
+    // 2. ÂM THANH WEB AUDIO API (OFFLINE 100%)
+    // =====================================================
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playChipSound() {
+      if (!state.soundOn) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(1150, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(520, ctx.currentTime + 0.06);
+      gain.gain.setValueAtTime(0.18, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.08);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.09);
+    }
+
+    function playShakeSound() {
+      if (!state.soundOn) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      for (let i = 0; i < 12; i++) {
+        const t = ctx.currentTime + i * 0.18;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(210 + Math.random() * 280, t);
+        gain.gain.setValueAtTime(0.055, t);
+        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.045);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + 0.05);
+      }
+    }
+
+    function playOpenBowlSound() {
+      if (!state.soundOn) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(300, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(760, ctx.currentTime + 0.18);
+      gain.gain.setValueAtTime(0.16, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.22);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.24);
+    }
+
+    function playWinSound() {
+      if (!state.soundOn) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      [523.25, 659.25, 783.99, 1046.5].forEach((freq, idx) => {
+        const t = ctx.currentTime + idx * 0.09;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, t);
+        gain.gain.setValueAtTime(0.16, t);
+        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.26);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + 0.28);
+      });
+    }
+
+    // =====================================================
+    // 3. TIỆN ÍCH HIỂN THỊ & TOAST
+    // =====================================================
+    let toastTimeout = null;
+    function showToast(msg) {
+      toastBox.textContent = msg;
+      toastBox.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => toastBox.classList.remove('show'), 2200);
+    }
+
+    function fmt(num) {
+      return Number(num || 0).toLocaleString('vi-VN');
+    }
+
+    function updateUI() {
+      balanceEl.textContent = fmt(state.balance) + 'đ';
+      const updateBadge = (el, val) => {
+        el.textContent = val > 0 ? fmt(val) : '0';
+        el.classList.toggle('empty', val <= 0);
+      };
+      updateBadge(betTaiEl, state.bets.TAI);
+      updateBadge(betXiuEl, state.bets.XIU);
+      poolTaiEl.textContent = 'Cả bàn: ' + fmt(state.fakePool.TAI + state.bets.TAI);
+      poolXiuEl.textContent = 'Cả bàn: ' + fmt(state.fakePool.XIU + state.bets.XIU);
+    }
+
+    // =====================================================
+    // 4. TẠO 3 VIÊN XÚC XẮC 3D
+    // =====================================================
+    function createDiceDOM() {
+      const scene = document.getElementById('diceScene');
+      scene.innerHTML = '';
+      for (let i = 0; i < 3; i++) {
+        const wrapper = document.createElement('div');
+        wrapper.className = `die-wrapper pos-${i}`;
+        const cube = document.createElement('div');
+        cube.className = 'die-cube';
+        cube.id = `dieCube${i}`;
+
+        for (let f = 1; f <= 6; f++) {
+          const face = document.createElement('div');
+          face.className = `die-face face-${f}`;
+          const activePips = PIP_MAP[f];
+          for (let cell = 0; cell < 9; cell++) {
+            const slot = document.createElement('div');
+            if (activePips.includes(cell)) {
+              slot.className = 'pip' + (f === 1 || f === 4 ? ' red' : '');
+            }
+            face.appendChild(slot);
+          }
+          cube.appendChild(face);
+        }
+        wrapper.appendChild(cube);
+        scene.appendChild(wrapper);
+      }
+      applyDiceValues(state.dice);
+    }
+
+    function applyDiceValues(values) {
+      values.forEach((val, idx) => {
+        const cube = document.getElementById(`dieCube${idx}`);
+        if (cube) {
+          cube.style.transform = FACE_ROTATIONS[val] || FACE_ROTATIONS[1];
+        }
+      });
+    }
+
+    // =====================================================
+    // 5. ĐẶT CƯỢC & ĐIỀU KHIỂN
+    // =====================================================
+    document.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(c => c.classList.remove('selected'));
+        chip.classList.add('selected');
+        const val = chip.getAttribute('data-val');
+        state.selectedChip = val === 'ALL' ? 'ALL' : Number(val);
+        playChipSound();
+      });
+    });
+
+    function placeBet(type) {
+      if (!state.currentUser) {
+        openModal('authModal');
+        return;
+      }
+      if (state.phase !== 'BETTING') {
+        showToast('Hết thời gian đặt cược cho phiên này!');
+        return;
+      }
+      const amount = state.selectedChip === 'ALL' ? state.balance : state.selectedChip;
+      if (amount <= 0) {
+        showToast('Số dư 0đ! Hãy vào Hòm thư lấy BOY88TANTHU20K hoặc Nạp tiền.');
+        return;
+      }
+      if (state.balance < amount) {
+        showToast('Số dư không đủ để đặt mức phỉnh này!');
+        return;
+      }
+      state.balance -= amount;
+      state.bets[type] += amount;
+      updateActiveAccount(acc => {
+        acc.balance = state.balance;
+        acc.wageredSinceDeposit = Number(acc.wageredSinceDeposit || 0) + amount;
+      });
+      playChipSound();
+      updateUI();
+    }
+
+    document.getElementById('clearBetBtn').addEventListener('click', () => {
+      if (state.phase !== 'BETTING') return;
+      const refund = state.bets.TAI + state.bets.XIU;
+      if (refund > 0) {
+        state.balance += refund;
+        state.bets = { TAI: 0, XIU: 0 };
+        updateActiveAccount(acc => {
+          acc.balance = state.balance;
+          acc.wageredSinceDeposit = Math.max(0, Number(acc.wageredSinceDeposit || 0) - refund);
+        });
+        updateUI();
+        showToast('Đã xóa và hoàn lại tiền cược!');
+      }
+    });
+
+    document.getElementById('rebetBtn').addEventListener('click', () => {
+      if (!state.currentUser) { openModal('authModal'); return; }
+      if (state.phase !== 'BETTING') {
+        showToast('Chỉ có thể cược lại trong lúc đang đặt cược!');
+        return;
+      }
+      const totalLast = state.lastBets.TAI + state.lastBets.XIU;
+      if (totalLast <= 0) {
+        showToast('Chưa có lịch sử cược ở phiên trước!');
+        return;
+      }
+      if (state.balance < totalLast) {
+        showToast('Số dư không đủ để cược lại!');
+        return;
+      }
+      state.balance -= totalLast;
+      state.bets.TAI += state.lastBets.TAI;
+      state.bets.XIU += state.lastBets.XIU;
+      updateActiveAccount(acc => {
+        acc.balance = state.balance;
+        acc.wageredSinceDeposit = Number(acc.wageredSinceDeposit || 0) + totalLast;
+      });
+      playChipSound();
+      updateUI();
+      showToast('Đã đặt lại cược của phiên trước!');
+    });
+
+    document.getElementById('soundToggleBtn').addEventListener('click', (e) => {
+      state.soundOn = !state.soundOn;
+      e.currentTarget.textContent = state.soundOn ? '🔊' : '🔇';
+    });
+
+    const handModeBtn = document.getElementById('handModeBtn');
+    const handLabelEl = document.getElementById('handLabel');
+
+    function updateHandModeUI() {
+      const isSqueezeMode = !state.autoOpen;
+      handModeBtn.classList.toggle('squeeze-on', isSqueezeMode);
+      handModeBtn.setAttribute('aria-pressed', String(isSqueezeMode));
+      handLabelEl.textContent = isSqueezeMode ? 'Tự nặn bát' : 'Tự mở bát';
+      handModeBtn.title = isSqueezeMode
+        ? 'Đang bật Tự nặn bát — Bấm để chuyển sang Tự mở bát'
+        : 'Đang bật Tự mở bát — Bấm để chuyển sang Tự nặn bát';
+    }
+
+    handModeBtn.addEventListener('click', () => {
+      state.autoOpen = !state.autoOpen;
+      updateHandModeUI();
+      showToast(
+        state.autoOpen
+          ? 'Đã chuyển sang chế độ Tự mở bát'
+          : 'Đã bật chế độ Tự nặn bát (chờ tối đa 10s)'
+      );
+    });
+
+    // =====================================================
+    // 6. VÒNG LẶP PHIÊN TỰ ĐỘNG VÔ HẠN
+    //    Đặt cược (20s) -> Xóc (2.5s) -> Nặn/Tự mở (tối đa 10s) -> Kết quả (5s)
+    // =====================================================
+    function clearWinHighlights() {
+      document.getElementById('zoneTai').classList.remove('active-win');
+      document.getElementById('zoneXiu').classList.remove('active-win');
+    }
+
+    function resetBowlPosition() {
+      bowlEl.classList.remove('smooth-move', 'dragging', 'shaking-bowl');
+      bowlEl.style.opacity = '1';
+      bowlEl.style.transform = 'translate(-50%, -50%) translate(0px, 0px)';
+      bowlHint.textContent = 'Đợi xóc xong để nặn';
+    }
+
+    function startNewRound(incrementSession = true) {
+      clearInterval(state.timerId);
+      clearWinHighlights();
+      if (incrementSession) state.sessionNumber++;
+      sessionEl.textContent = `PHIÊN #${state.sessionNumber}`;
+      state.phase = 'BETTING';
+      state.timeLeft = 20;
+      state.bowlRevealed = false;
+      state.bets = { TAI: 0, XIU: 0 };
+      state.fakePool = {
+        TAI: Math.floor(Math.random() * 12 + 3) * 1000000,
+        XIU: Math.floor(Math.random() * 12 + 3) * 1000000
+      };
+      phaseLabel.textContent = 'ĐANG ĐẶT CƯỢC';
+      timerEl.textContent = state.timeLeft;
+      timerEl.classList.remove('urgent');
+      resultBanner.textContent = `Phiên #${state.sessionNumber}: Mời đặt cược!`;
+      resetBowlPosition();
+      updateUI();
+
+      state.timerId = setInterval(() => {
+        if (state.phase !== 'BETTING') return;
+        state.timeLeft--;
+        timerEl.textContent = Math.max(0, state.timeLeft);
+        if (state.timeLeft <= 5) timerEl.classList.add('urgent');
+        if (Math.random() > 0.35) {
+          state.fakePool.TAI += Math.floor(Math.random() * 8) * 100000;
+          state.fakePool.XIU += Math.floor(Math.random() * 8) * 100000;
+          updateUI();
+        }
+        if (state.timeLeft <= 0) {
+          clearInterval(state.timerId);
+          startShaking();
+        }
+      }, 1000);
+    }
+
+    function startShaking() {
+      clearInterval(state.timerId);
+      if (state.bets.TAI + state.bets.XIU > 0) {
+        state.lastBets = { ...state.bets };
+      }
+      state.phase = 'SHAKING';
+      phaseLabel.textContent = 'ĐANG XÓC ĐĨA';
+      timerEl.textContent = '--';
+      timerEl.classList.remove('urgent');
+      resultBanner.textContent = `Phiên #${state.sessionNumber}: Đang lắc bát...`;
+
+      state.dice = [
+        Math.floor(Math.random() * 6) + 1,
+        Math.floor(Math.random() * 6) + 1,
+        Math.floor(Math.random() * 6) + 1
+      ];
+
+      bowlEl.classList.add('shaking-bowl');
+      for (let i = 0; i < 3; i++) {
+        document.getElementById(`dieCube${i}`).classList.add('shaking');
+      }
+      playShakeSound();
+
+      setTimeout(() => {
+        bowlEl.classList.remove('shaking-bowl');
+        for (let i = 0; i < 3; i++) {
+          document.getElementById(`dieCube${i}`).classList.remove('shaking');
+        }
+        applyDiceValues(state.dice);
+        state.phase = 'REVEAL';
+
+        if (state.autoOpen) {
+          phaseLabel.textContent = 'TỰ MỞ BÁT';
+          bowlHint.textContent = 'Đang mở bát...';
+          resultBanner.textContent = 'Đang tự động mở bát...';
+          state.timeLeft = 1;
+        } else {
+          phaseLabel.textContent = 'MỜI NẶN BÁT';
+          bowlHint.textContent = 'Kéo bát để nặn';
+          resultBanner.textContent = 'Kéo bát sứ đen để nặn kết quả!';
+          state.timeLeft = 10;
+        }
+
+        timerEl.textContent = state.timeLeft;
+        state.timerId = setInterval(() => {
+          if (state.phase !== 'REVEAL') return;
+          state.timeLeft--;
+          timerEl.textContent = Math.max(0, state.timeLeft);
+          if (state.timeLeft <= 0) {
+            clearInterval(state.timerId);
+            openBowlAuto();
+          }
+        }, 1000);
+      }, 2500);
+    }
+
+    function openBowlAuto() {
+      if (state.phase !== 'REVEAL' || state.bowlRevealed) return;
+      clearInterval(state.timerId);
+      bowlEl.classList.add('smooth-move');
+      bowlEl.style.transform = 'translate(-50%, -50%) translate(195px, -75px) rotate(18deg)';
+      bowlEl.style.opacity = '0.12';
+      playOpenBowlSound();
+      finalizeResult();
+    }
+
+    function finalizeResult() {
+      if (state.bowlRevealed) return;
+      clearInterval(state.timerId);
+      state.bowlRevealed = true;
+      state.phase = 'RESULT';
+      phaseLabel.textContent = 'PHIÊN MỚI SAU';
+      bowlHint.textContent = '';
+
+      const [d1, d2, d3] = state.dice;
+      const sum = d1 + d2 + d3;
+      const outcome = sum >= 11 ? 'TAI' : 'XIU';
+
+      if (outcome === 'TAI') document.getElementById('zoneTai').classList.add('active-win');
+      else document.getElementById('zoneXiu').classList.add('active-win');
+
+      const winAmount = outcome === 'TAI' ? state.bets.TAI * 2 : state.bets.XIU * 2;
+      if (winAmount > 0) {
+        state.balance += winAmount;
+        updateActiveAccount(acc => { acc.balance = state.balance; });
+        playWinSound();
+        const floatLayer = document.getElementById('winFloatLayer');
+        if (floatLayer) {
+          const reward = document.createElement('div');
+          reward.className = 'win-float';
+          reward.textContent = `+${fmt(winAmount)}đ`;
+          floatLayer.appendChild(reward);
+          setTimeout(() => reward.remove(), 1900);
+        }
+        showToast(`Phiên #${state.sessionNumber}: Thắng +${fmt(winAmount)}!`);
+      }
+
+      const labelText = outcome === 'TAI' ? 'TÀI' : 'XỈU';
+      resultBanner.textContent = `#${state.sessionNumber}: ${d1} - ${d2} - ${d3} = ${sum} (${labelText})`;
+
+      state.history.push({
+        session: state.sessionNumber,
+        dice: [d1, d2, d3],
+        sum,
+        outcome
+      });
+      if (state.history.length > 60) state.history.shift();
+      renderHistory();
+      updateUI();
+
+      state.timeLeft = 5;
+      timerEl.textContent = state.timeLeft;
+      timerEl.classList.remove('urgent');
+      state.timerId = setInterval(() => {
+        if (state.phase !== 'RESULT') return;
+        state.timeLeft--;
+        timerEl.textContent = Math.max(0, state.timeLeft);
+        if (state.timeLeft <= 0) {
+          clearInterval(state.timerId);
+          startNewRound(true);
+        }
+      }, 1000);
+    }
+
+    // =====================================================
+    // 7. HIỂN THỊ LỊCH SỬ CẦU (TỐI ĐA 24 PHIÊN)
+    // =====================================================
+    function renderHistory() {
+      historyDots.innerHTML = '';
+      let cTai = 0, cXiu = 0;
+
+      const visibleHistory = state.history.slice(-24);
+      visibleHistory.forEach(item => {
+        if (item.outcome === 'TAI') cTai++;
+        else cXiu++;
+      });
+
+      visibleHistory.forEach((item, idx) => {
+        const dot = document.createElement('div');
+        const isLatest = idx === visibleHistory.length - 1;
+        dot.className = 'dot ' + item.outcome.toLowerCase() + (isLatest ? ' latest' : '');
+        const resLabel = item.outcome === 'TAI' ? 'TÀI' : 'XỈU';
+        const detailText = `Phiên #${item.session} • Xúc xắc: ${item.dice.join(' - ')} • Tổng: ${item.sum} (${resLabel})`;
+        dot.title = detailText;
+        dot.textContent = item.sum;
+
+        dot.addEventListener('mouseenter', () => { historyTooltip.textContent = detailText; });
+        dot.addEventListener('click', () => { historyTooltip.textContent = detailText; });
+
+        historyDots.appendChild(dot);
+      });
+
+      if (visibleHistory.length > 0) {
+        const last = visibleHistory[visibleHistory.length - 1];
+        const lastLabel = last.outcome === 'TAI' ? 'TÀI' : 'XỈU';
+        historyTooltip.textContent = `Mới nhất: Phiên #${last.session} • ${last.dice.join(' - ')} • Tổng ${last.sum} (${lastLabel})`;
+      }
+
+      historyStats.innerHTML = `<span class="stat-tai">Tài: ${cTai}</span><span style="opacity:0.35">|</span><span class="stat-xiu">Xỉu: ${cXiu}</span>`;
+    }
+
+    // =====================================================
+    // 8. KÉO / CHẠM NẶN BÁT (POINTER / TOUCH / MOUSE)
+    //    Kéo quá 55% đường kính bát (~104px) sẽ tự mở hẳn
+    // =====================================================
+    let isDragging = false;
+    let startX = 0, startY = 0;
+    const OPEN_THRESHOLD = 104;
+
+    function dragStart(clientX, clientY) {
+      if (state.phase !== 'REVEAL' || state.bowlRevealed) return;
+      isDragging = true;
+      startX = clientX;
+      startY = clientY;
+      bowlEl.classList.remove('smooth-move');
+      bowlEl.classList.add('dragging');
+    }
+
+    function dragMove(clientX, clientY) {
+      if (!isDragging) return;
+      const dx = clientX - startX;
+      const dy = clientY - startY;
+      bowlEl.style.transform = `translate(-50%, -50%) translate(${dx}px, ${dy}px)`;
+      const dist = Math.hypot(dx, dy);
+      if (dist >= OPEN_THRESHOLD) {
+        isDragging = false;
+        bowlEl.classList.remove('dragging');
+        bowlEl.classList.add('smooth-move');
+        bowlEl.style.opacity = '0.12';
+        playOpenBowlSound();
+        finalizeResult();
+      }
+    }
+
+    function dragEnd() {
+      if (!isDragging) return;
+      isDragging = false;
+      bowlEl.classList.remove('dragging');
+      if (!state.bowlRevealed) {
+        bowlEl.classList.add('smooth-move');
+        bowlEl.style.transform = 'translate(-50%, -50%) translate(0px, 0px)';
+      }
+    }
+
+    bowlEl.addEventListener('pointerdown', e => {
+      bowlEl.setPointerCapture?.(e.pointerId);
+      dragStart(e.clientX, e.clientY);
+    });
+    window.addEventListener('pointermove', e => {
+      if (isDragging) dragMove(e.clientX, e.clientY);
+    });
+    window.addEventListener('pointerup', dragEnd);
+    window.addEventListener('pointercancel', dragEnd);
+
+    // =====================================================
+    // 9. TẢI FILE HTML VỀ MÁY
+    // =====================================================
+    document.getElementById('downloadBtn').addEventListener('click', () => {
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'boy88-club-tx.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Đã tải file boy88-club-tx.html về máy!');
+    });
+
+    // =====================================================
+    // 10. KHỞI TẠO
+    // =====================================================
+    window.addEventListener('load', () => {
+      createDiceDOM();
+      state.history = [
+        { session: 1, dice: [4, 4, 4], sum: 12, outcome: 'TAI' },
+        { session: 2, dice: [2, 3, 3], sum: 8, outcome: 'XIU' },
+        { session: 3, dice: [5, 5, 4], sum: 14, outcome: 'TAI' },
+        { session: 4, dice: [3, 4, 4], sum: 11, outcome: 'TAI' },
+        { session: 5, dice: [1, 2, 4], sum: 7, outcome: 'XIU' },
+        { session: 6, dice: [2, 3, 4], sum: 9, outcome: 'XIU' }
+      ];
+      state.sessionNumber = 6;
+      updateHandModeUI();
+      renderHistory();
+      const savedUser = localStorage.getItem(SESSION_USER_KEY);
+      const accounts = loadAccounts();
+      renderVietQrCanvas();
+      if (savedUser && accounts[savedUser]) {
+        state.currentUser = savedUser;
+        syncStateFromAccount(accounts[savedUser]);
+        closeModal('authModal');
+        if (!accounts[savedUser].characterName) {
+          openModal('characterModal');
+        }
+      } else {
+        syncStateFromAccount(null);
+        openModal('authModal');
+      }
+      startNewRound(true);
+    });
+  </script>
+</body>
+</html>
